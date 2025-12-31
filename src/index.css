@@ -1,0 +1,73 @@
+/* 1. Import Luxury Fonts: Montserrat (Headings) & Lato (Body) */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Montserrat:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 2. Global Dark Luxury Reset */
+body {
+  background-color: #1A1A1A; /* Charcoal Black */
+  color: #F5F5F5;            /* Off-White Text */
+  font-family: 'Lato', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* 3. Luxury Headings (Gold & Serif) */
+h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: 'Montserrat', serif;
+  color: #D4AF37; /* Manor Gold */
+  letter-spacing: 0.02em;
+}
+
+/* 4. Luxury Gold Button Class */
+.btn-gold {
+  background-image: linear-gradient(135deg, #D4AF37 0%, #AA8C2C 100%);
+  color: #1A1A1A; /* Dark Text on Gold */
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
+}
+
+.btn-gold:hover {
+  background-image: linear-gradient(135deg, #E5C558 0%, #C5A028 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+}
+
+.btn-gold:active {
+  transform: translateY(0);
+}
+
+/* 5. Inputs & Forms (Dark Mode) */
+input, select, textarea {
+  background-color: #242424;
+  border: 1px solid #333;
+  color: #FFF;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #D4AF37;
+  box-shadow: 0 0 0 1px #D4AF37;
+}
+
+/* 6. Custom Scrollbar (Gold Accent) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1A1A1A;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}

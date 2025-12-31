@@ -1,0 +1,77 @@
+/* Laptop responsive styles (min-width: 768px) */
+
+@media (min-width: 768px) {
+  /* Checkout page */
+  .checkout-container {
+    padding: 1.5rem;
+  }
+  .checkout-title {
+    font-size: 1.5rem;
+  }
+  .checkout-progress {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+  .checkout-input {
+    padding: 0.4rem;
+  }
+  .checkout-button {
+    padding: 0.4rem;
+    font-size: 0.9rem;
+  }
+
+  /* Payment page */
+  .payment-container {
+    margin: 1rem auto;
+    padding: 1rem;
+  }
+  .payment-title {
+    font-size: 1.25rem;
+  }
+  .payment-input {
+    padding: 0.4rem;
+    font-size: 0.9rem;
+  }
+  .payment-button {
+    padding: 0.6rem;
+    font-size: 1rem;
+  }
+
+  /* Cart page */
+  .cart-list {
+    gap: 1rem;
+  }
+  .cart-item {
+    padding: 1rem;
+  }
+  .cart-image {
+    width: 4rem;
+    height: 4rem;
+  }
+  .cart-name {
+    font-size: 1rem;
+  }
+  .cart-price {
+    font-size: 0.9rem;
+  }
+  .cart-controls {
+    margin-top: 0.75rem;
+  }
+  .cart-button {
+    padding: 0.4rem 0.6rem;
+    font-size: 0.8rem;
+  }
+  .cart-quantity {
+    padding: 0.6rem;
+    font-size: 0.9rem;
+  }
+  .cart-remove {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.9rem;
+  }
+
+  /* CartSidebar */
+  .sidebar-container {
+    padding: 0.75rem;
+  }
+}

@@ -1,0 +1,95 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  #root {
+    padding: 2rem;
+  }
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.legal-text {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #777;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* Cart Badge Styles */
+.cart-icon-container {
+  position: relative;
+  display: inline-block;
+}
+
+.cart-badge {
+  /* Positioning the badge */
+  position: absolute;
+  top: -8px;
+  right: -8px;
+
+  /* The look */
+  background-color: #C8A870; /* Matte Gold */
+  color: white;
+  border-radius: 50%; /* Makes it a perfect circle */
+
+  /* Sizing and alignment */
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Font */
+  font-size: 12px;
+  font-weight: 600;
+
+  /* Hide/Show Animation */
+  transform: scale(0); /* Start hidden */
+  transition: transform 0.2s ease-in-out;
+}
+
+/* This class will be added by JavaScript to show the badge */
+.cart-badge.show {
+  transform: scale(1); /* Show the badge */
+}
